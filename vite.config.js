@@ -3,5 +3,6 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/Resumeit/',
+  base: '/sixseven-ahh/',
 })
+//ill add Resumeit after checkup 
